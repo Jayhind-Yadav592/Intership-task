@@ -1,0 +1,36 @@
+// Variables
+$primary-color: #3498db;
+$secondary-color: #2c3e50;
+$bg-color: #f4f6f8;
+$radius: 8px;
+
+// Body styling
+body {
+  font-family: Arial, sans-serif;
+  background-color: $bg-color;
+}
+
+// Container
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+
+  h1 {
+    color: $secondary-color;
+  }
+
+  button {
+    padding: 10px 20px;
+    background-color: $primary-color;
+    color: white;
+    border: none;
+    border-radius: $radius;
+    cursor: pointer;
+
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+}
